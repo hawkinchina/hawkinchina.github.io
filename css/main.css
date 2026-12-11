@@ -1835,7 +1835,7 @@ pre .javascript .function {
   width: 4px;
   height: 4px;
   border-radius: 50%;
-  background: #098ead;
+  background: #ff7839;
 }
 .links-of-blogroll {
   font-size: 13px;
@@ -3132,4 +3132,10 @@ pre .javascript .function {
   .pagination {
     margin: 8px 0 0;
   }
+}
+#QR img {
+  width: 220px !important;
+  max-width: 100%;
+  display: inline-block;
+  margin: 0.8em 1em 0 1em !important;
 }
